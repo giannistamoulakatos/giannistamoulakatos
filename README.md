@@ -1,7 +1,7 @@
 
-# 👋 Hi, I'm Giannis Stamoulakatos
+# Hi, I'm Giannis Stamoulakatos
 
-### 🎓 Graduate Student | AI Enthusiast | Cybersecurity & IoT Researcher
+### Graduate Student | AI Enthusiast | Cybersecurity & IoT Researcher
 
 I'm an undergraduate university student passionate about **Artificial Intelligence, Cybersecurity, and Software Development**.
 
@@ -9,16 +9,16 @@ I enjoy solving complex problems, developing innovative solutions, and exploring
 
 ---
 
-## 🚀 What I Do
+## What I Do
 
-- 🤖 **Artificial Intelligence:** Exploring AI applications, intelligent systems, and object detection.
-- 🔐 **Cybersecurity:** Learning penetration testing, network security, and vulnerability assessment.
-- 💻 **Software Development:** Building applications and solving programming challenges.
-- 🌐 **IoT Development:** Working with connected devices and smart systems.
+- **Artificial Intelligence:** Exploring AI applications, intelligent systems, and object detection.
+-  **Cybersecurity:** Learning penetration testing, network security, and vulnerability assessment.
+-  **Software Development:** Building applications and solving programming challenges.
+-  **IoT Development:** Working with connected devices and smart systems.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 ### Programming Languages
 
@@ -47,9 +47,9 @@ Also familiar with: Netdiscover.
 
 ---
 
-## 🧪 Featured Projects
+##  Featured Projects
 
-### 🤖 Dangerous Items Detection with AI
+###  Dangerous Items Detection with AI
 
 [![Project](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/giannistamoulakatos/Detection_dangerous_items_with_AI)
 
@@ -57,7 +57,7 @@ An AI-based project developed as part of an Elements of AI seminar.
 
 **Main objective:** Detect potentially dangerous objects in a room and transmit relevant information to the police through an encrypted webhook.
 
-### 🚦 Traffic Accident Prevention System with IoT
+###  Traffic Accident Prevention System with IoT
 
 [![Project](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/giannistamoulakatos/Avoiding_trafic_system_with_iot)
 
@@ -67,7 +67,7 @@ An IoT-based project developed as part of my university coursework at Ionian Uni
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=giannistamoulakatos&show_icons=true&theme=tokyonight&hide_border=true)
 
@@ -75,7 +75,7 @@ An IoT-based project developed as part of my university coursework at Ionian Uni
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/%CE%B3%CE%B9%CE%AC%CE%BD%CE%BD%CE%B7%CF%82-%CF%83%CF%84%CE%B1%CE%BC%CE%BF%CF%85%CE%BB%CE%B1%CE%BA%CE%AC%CF%84%CE%BF%CF%82-a46364341/)
 
@@ -83,4 +83,4 @@ An IoT-based project developed as part of my university coursework at Ionian Uni
 
 ---
 
-⭐ *Always learning, building, and exploring new technologies.*
+ *Always learning, building, and exploring new technologies.*
