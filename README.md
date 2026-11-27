@@ -1,7 +1,7 @@
 
 # Hi, I'm Giannis Stamoulakatos
 
-### Graduate Student | AI Enthusiast | Cybersecurity & IoT Researcher
+### Graduate Student | AI Enthusiast | Cybersecurity & IoT Developer
 
 I'm an undergraduate university student passionate about **Artificial Intelligence, Cybersecurity, and Software Development**.
 
